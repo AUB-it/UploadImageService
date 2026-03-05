@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="UploadAPI.Test/UploadAPI.Test.csproj" />
+  <Project Path="UploadAPI/UploadAPI.csproj" />
+</Solution>
